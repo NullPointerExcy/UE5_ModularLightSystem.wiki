@@ -4,6 +4,6 @@ This wiki is a collection of documentation, guides, and tutorials for the Unreal
 
 ## Table of Contents
 
-- [Setup](#setup)
-- [Blueprints](#blueprints)
-  - [BP_Light](#bp_light)
+- [Setup](Setup)
+- [Blueprints](Blueprints)
+  - [BP_Light](BP_Light)
