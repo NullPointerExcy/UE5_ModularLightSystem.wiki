@@ -14,4 +14,4 @@ Input Mapping field. This ensures the interaction key (like `E`, `F`, etc.) work
 That's it! You can now use the light components in your project.
 
 In the following sections, you can find more information about the available components and how to use them.
-[Blueprints](Blueprints.md)
+[Blueprints](Blueprints)
