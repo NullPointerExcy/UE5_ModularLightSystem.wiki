@@ -92,11 +92,12 @@ It can be connected to other lights to form a circuit, move, rotate, scale, has 
 | Cable Material | `Material`         | `M_CableMaterial`                 | The material for the cables.                                                                                                         |
 
 ### Light Movement
-| Property             | Type              | Default Value | Description                                                        |
-|----------------------|-------------------|---------------|--------------------------------------------------------------------|
-| Movement Direction | `Enum` | `None`        | The direction of the movement (`None`, `XAxis`, `YAxis`, `ZAxis`). |
-| Movement Speed | `Float`            | 200.0         | The speed of the movement.                                        |
-| Use Random Direction Change? | `Boolean`          | False         | Should the light change direction randomly?                       |
-| Rotate Around Axis | `Enum` | `None`        | The axis to rotate around (`None`, `XAxis`, `YAxis`, `ZAxis`). |
-| Rotation Direction | `Enum` | `Clockwise`   | The direction of the rotation (`Clockwise`, `CounterClockwise`). |
-| Rotation Speed | `Float`            | 0.0           | The speed of the rotation.                                        |
+| Property             | Type              | Default Value | Description                                                                  |
+|----------------------|-------------------|---------------|------------------------------------------------------------------------------|
+| Movement Direction | `Enum` | `None`        | The direction of the movement (`None`, `XAxis`, `YAxis`, `ZAxis`, `Spline`). |
+| Follow Spline | `Actor` | None          | The spline actor to follow.                                                  |
+| Movement Speed | `Float`            | 200.0         | The speed of the movement.                                                   |
+| Use Random Direction Change? | `Boolean`          | False         | Should the light change direction randomly?                                  |
+| Rotate Around Axis | `Enum` | `None`        | The axis to rotate around (`None`, `XAxis`, `YAxis`, `ZAxis`).               |
+| Rotation Direction | `Enum` | `Clockwise`   | The direction of the rotation (`Clockwise`, `CounterClockwise`).             |
+| Rotation Speed | `Float`            | 0.0           | The speed of the rotation.                                                   |
