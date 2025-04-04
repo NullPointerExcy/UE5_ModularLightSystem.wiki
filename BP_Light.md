@@ -85,9 +85,9 @@ It can be connected to other lights to form a circuit, move, rotate, scale, has 
 | Display Cables? | `Boolean`          | False                             | Should cables to the connected lights be displayed?                                                                                     |
 | Cable Width | `Float`            | 2.0                               | The width of the cables.                                                                                                            |
 | Cable Use Collision? | `Boolean`          | False                             | Should the cables use collision?                                                                                                     |
-| Cable Use Stiffness? | `Boolean`          | False                             | Should the cables use stiffness?                                                                                                     |
-| Cable Attach Start? | `Boolean`          | False                             | Should the cables attach to the start of the light?                                                                                  |
-| Cable Attach End? | `Boolean`          | False                             | Should the cables attach to the end of the light?                                                                                    |
+| Cable Use Stiffness? | `Boolean`          | True                              | Should the cables use stiffness?                                                                                                     |
+| Cable Attach Start? | `Boolean`          | True                              | Should the cables attach to the start of the light?                                                                                  |
+| Cable Attach End? | `Boolean`          | True                              | Should the cables attach to the end of the light?                                                                                    |
 | Cable Spawn Collision Handling Override | `Enum`            | `Always Spawn, Ignore Collisions` | The collision handling override for the cables.                                                                                     |
 | Cable Material | `Material`         | `M_CableMaterial`                 | The material for the cables.                                                                                                         |
 
