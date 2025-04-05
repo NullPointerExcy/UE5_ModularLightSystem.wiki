@@ -7,7 +7,10 @@ Add `BP_LightInteractionManager` from `Content/MLS/Blueprints/Manager/` into you
 
 ### 2. Enhanced Input System Required
 Make sure your project uses the Enhanced Input System. 
-Set up an input action called `IA_Use` (Or you can change it inside the Blueprint `BP_LightInteractionManager` -> `Event Tick`).
+Set up an input action called `IA_Use` (Change it inside the Blueprint `BP_LightInteractionManager` -> `Event Tick`).
+
+![img.png](images/img.png)
+
 Click on the `BP_LightInteractionManager` and assign your input mapping context to the 
 Input Mapping field. This ensures the interaction key (like `E`, `F`, etc.) works correctly.
 
