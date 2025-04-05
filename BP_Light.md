@@ -96,6 +96,7 @@ It can be connected to other lights to form a circuit, move, rotate, scale, has 
 |------------------------------|-------------------|---------------|------------------------------------------------------------------------------|
 | Movement Direction           | `Enum` | `None`        | The direction of the movement (`None`, `XAxis`, `YAxis`, `ZAxis`, `Spline`). |
 | Follow Spline                | `Actor` | None          | The spline actor to follow.                                                  |
+| SplineStartIndex            | `Integer`          | 0             | The start index of the spline (If greater or smaller than the number of points, it will be set to 0). |
 | Reverse Spline Order? | `Boolean`          | False         | Should the light move in reverse order on the spline?                        |
 | Movement Speed               | `Float`            | 200.0         | The speed of the movement.                                                   |
 | Use Random Direction Change? | `Boolean`          | False         | Should the light change direction randomly?                                  |
