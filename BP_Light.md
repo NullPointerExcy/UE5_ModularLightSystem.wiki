@@ -101,3 +101,4 @@ It can be connected to other lights to form a circuit, move, rotate, scale, has 
 | Rotate Around Axis | `Enum` | `None`        | The axis to rotate around (`None`, `XAxis`, `YAxis`, `ZAxis`).               |
 | Rotation Direction | `Enum` | `Clockwise`   | The direction of the rotation (`Clockwise`, `CounterClockwise`).             |
 | Rotation Speed | `Float`            | 0.0           | The speed of the rotation.                                                   |
+| Rotate Mesh With Light? | `Boolean`          | False         | Should the mesh rotate with the light? (If false, the light still rotates)   |
