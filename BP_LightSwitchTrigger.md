@@ -21,6 +21,9 @@ for the light system. It can be used to turn on or off lights in th e scene when
 | Active Stat on Enter? | `Boolean` | True          | If true, the lights will be turned on when the player enters the trigger. |
 | Trigger with Delay? | `Boolean` | False         | If true, each light will be activated with a delay.                       |
 | Trigger Delay | `Float` | 0.0 s         | Delay time in seconds before activating the next light.                   |
+| Allow Player Interaction? | `Boolean` | True          | If true, the player can interact with the trigger.                        |
+| Allow Other Classes | `Array<Class>` | []            | Array of classes that can interact with the trigger. |
+| Allow Specific Actors | `Array<Actor>` | []            | Array of specific actors that can interact with the trigger. |
 | Trigger Type | `Enum` | `Box` | Type of trigger box. Options: `Box`, `Sphere`, `Cylinder`.                |
 | Use as Switch? | `Boolean` | False         | If true, the trigger will act as a switch (Interaction).                  |
 | Trigger Switch Mesh | `Static Mesh` | None          | Static mesh used for the trigger switch.                                   |
