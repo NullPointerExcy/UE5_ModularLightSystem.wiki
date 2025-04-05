@@ -17,6 +17,7 @@ for the light system. It can be used to turn on or off lights in th e scene when
 | --- |----------------|---------------|---------------------------------------------------------------------------|
 | Do Once? | `Boolean` | False         | If true, the trigger will only be activated once.                         |
 | Connected Lights | `Array<BP_Light>` | []            | Array of lights connected to the trigger.                                 |
+| Connected Light Strings | `Array<BP_LightString>` | []            | Array of light strings connected to the trigger.                           |
 | Use Same State? | `Boolean` | False         | If true, all lights will be set to the same state.                        |
 | Active Stat on Enter? | `Boolean` | True          | If true, the lights will be turned on when the player enters the trigger. |
 | Trigger with Delay? | `Boolean` | False         | If true, each light will be activated with a delay.                       |
