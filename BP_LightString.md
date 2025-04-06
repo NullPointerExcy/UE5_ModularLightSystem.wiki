@@ -10,7 +10,7 @@ It uses the Unreal Engine Cable Component to display the cable. The distribution
 
 | Property | Type | Default Value      | Description                                       |
 | --- |----------------|--------------------|---------------------------------------------------|
-| Default on? | `Boolean` | False              | If true, the lights will be on by default.       |
+| Default on? | `Boolean` | True               | If true, the lights will be on by default.       |
 | Num of Lights | `Integer` | 0                  | Number of lights in the string.                   |
 |Light Intensity | `Float` | 50.0 lm            | Intensity of the lights in the string.            |
 | Light Radius | `Float` | 80                 | Radius of the lights in the string.               |
@@ -19,7 +19,7 @@ It uses the Unreal Engine Cable Component to display the cable. The distribution
 | Use Gradient Colors? | `Boolean` | False              | If true, the lights will use gradient colors.     |
 | Gradient Curve | `Color Curve` | None               | Color curve used for the gradient. |
 | Gradient Duration | `Float` | 10.0 s             | Duration of the gradient in seconds.              |
-| Gradient Forward? | `Boolean` | True              | If true, the gradient will go forward.            |
+| Gradient Forward? | `Boolean` | True               | If true, the gradient will go forward.            |
 | Randomize Gradient Across Lights? | `Boolean` | False              | If true, the gradient will be randomized across the lights. |
 
 ### Cable Settings
