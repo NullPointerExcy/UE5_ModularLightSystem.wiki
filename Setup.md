@@ -3,7 +3,7 @@
 To setup the Modular Light System in your project, follow these steps:
 
 ### 1. Add the Interaction Manager to the Level
-Add [BP_LightInteractionManager](BP_LightInteractionManager) from `Content/MLS/Blueprints/Manager/` into your level.
+Add [BP_LightInteractionManager](BP_LightInteractionManager) from `Content/ModularLightSystem/Blueprints/Manager/` into your level.
 
 ### 2. Enhanced Input System Required
 Make sure your project uses the Enhanced Input System. 
