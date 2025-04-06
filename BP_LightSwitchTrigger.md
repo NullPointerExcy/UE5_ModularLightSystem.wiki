@@ -1,6 +1,6 @@
 # BP_LightSwitchTrigger
 
-The `BP_LightSwitchTrigger` is a Blueprint class that serves as a trigger 
+The [BP_LightSwitchTrigger](BP_LightSwitchTrigger) is a Blueprint class that serves as a trigger 
 for the light system. It can be used to turn on or off lights in th e scene when the player interacts with it.
 
 ## Features

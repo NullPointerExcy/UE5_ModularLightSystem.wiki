@@ -6,4 +6,8 @@ This wiki is a collection of documentation, guides, and tutorials for the Unreal
 
 - [Setup](Setup)
 - [Blueprints](Blueprints)
+  - [BP_LightInteractionManager](BP_LightInteractionManager)
   - [BP_Light](BP_Light)
+  - [BP_LightSwitchTrigger](BP_LightSwitchTrigger)
+  - [BP_LightString](BP_LightString) (`WIP`)
+  - [BP_PowerSupply](BP_PowerSupply) (`WIP`)

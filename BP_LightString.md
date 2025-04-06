@@ -2,7 +2,7 @@
 
 > This is a work in progress and not yet fully implemented.
 
-Spawn x number of `BP_Light` components in a row, on a spline. 
+Spawn x number of [BP_Light](BP_Light) components in a row, on a spline. 
 It uses the Unreal Engine Cable Component to display the cable. The distribution of the lights is done by an equal distance between them.
 
 ## Features

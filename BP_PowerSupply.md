@@ -2,7 +2,7 @@
 
 > This is a work in progress and not yet fully implemented.
 
-Supply `BP_Light` components with power.
+Supply [BP_Light](BP_Light) components with power.
 
 ## Features
 ### Power Supply Settings
