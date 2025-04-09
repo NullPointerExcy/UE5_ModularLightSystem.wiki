@@ -16,19 +16,20 @@ It can be connected to other lights to form a circuit, move, rotate, scale, has 
 
 ### Light Settings
 
-| Property | Type | Default Value | Description                                       |
-| --- |----------------|--------------|---------------------------------------------------|
-| Default On? | `Boolean` | True         | Should the light be on by default?                |
-| Default Destroyed? | `Boolean` | False        | Should the light be destroyed by default?         |
-| Is Destroyable? | `Boolean` | False        | Can the light be destroyed? (By projectiles etc.) |
-| Light Color | `Color` | White        | The color of the light.                           |
-| Light Cast Shadow? | `Boolean` | True         | Should the light cast shadows?                    |
-| Light Intensity | `Float` | 500 lm       | The intensity of the light.                       |
-| Light Radius | `Float` | 1000         | The radius of the light.                          |
-| Light Position | `Vector` | (0, 0, 0)    | The relative offset position of the light.        |
-| Light Rotation | `Vector` | (0, 0, 0)    | The relative offset rotation of the light.        |
-| Light Type | `Enum` | Point Light  | The type of the light.                            |
-| Light Health | `Float` | 100          | The health of the light (`Unused`)                |
+| Property | Type                     | Default Value | Description                                       |
+| --- |--------------------------|--------------|---------------------------------------------------|
+| Default On? | `Boolean`                | True         | Should the light be on by default?                |
+| Default Destroyed? | `Boolean`                | False        | Should the light be destroyed by default?         |
+| Is Destroyable? | `Boolean`                | False        | Can the light be destroyed? (By projectiles etc.) |
+| Light Tags | `Array<ECustomLightTag>` | None         | Tags for the light, primary used in BP_LightGroup for grouping. |
+| Light Color | `Color`                  | White        | The color of the light.                           |
+| Light Cast Shadow? | `Boolean`                | True         | Should the light cast shadows?                    |
+| Light Intensity | `Float`                  | 500 lm       | The intensity of the light.                       |
+| Light Radius | `Float`                  | 1000         | The radius of the light.                          |
+| Light Position | `Vector`                 | (0, 0, 0)    | The relative offset position of the light.        |
+| Light Rotation | `Vector`                 | (0, 0, 0)    | The relative offset rotation of the light.        |
+| Light Type | `Enum`                   | Point Light  | The type of the light.                            |
+| Light Health | `Float`                  | 100          | The health of the light (`Unused`)                |
 
 ### Light Destruction Trigger
 

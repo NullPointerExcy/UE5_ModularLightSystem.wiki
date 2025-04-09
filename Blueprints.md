@@ -11,3 +11,4 @@ and `BP_PowerSupply` and customize them to your needs, for each mesh, light type
 - [BP_LightSwitchTrigger](BP_LightSwitchTrigger)
 - [BP_LightString](BP_LightString) (`WIP`)
 - [BP_PowerSupply](BP_PowerSupply) (`WIP`)
+- [BP_LightGroup](BP_LightGroup)
