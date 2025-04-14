@@ -6,13 +6,15 @@ It can be connected to other lights to form a circuit, move, rotate, scale, has 
 ## Features
 ### Light Mesh
 
-| Property | Type | Default Value | Description                                                                                |
-| --- |----------------|---------------|--------------------------------------------------------------------------------------------|
-| Light Mesh | `Static Mesh` | None          | The mesh that represents the light source.                                                 |
-| Material Override | `Material` | None          | Override the material of the light mesh.                                                   |
-| Mesh Simulate Physics | `Boolean` | False         | Enable physics simulation for the mesh. (Necessary for moving light, if it should collide) |
-| Mesh Enable Gravity | `Boolean` | False         | Enable gravity for the mesh.                                                               |
-| Mesh Scale | `Vector` | (1, 1, 1)     | Scale of the mesh.                                                                         |
+| Property | Type | Default Value | Description                                                                                    |
+| --- |----------------|---------------|------------------------------------------------------------------------------------------------|
+| Light Mesh | `Static Mesh` | None          | The mesh that represents the light source.                                                     |
+| Material Override | `Material` | None          | Override the material of the light mesh.                                                       |
+| Material Instance On Override | `Material Instance` | None          | Override the material instance of the light mesh when it is on (Intesity > 0).                 |
+| Material Instance Off Override | `Material Instance` | None          | Override the material instance of the light mesh when it is off (Intesity = 0 OR isDestroyed). |
+| Mesh Simulate Physics | `Boolean` | False         | Enable physics simulation for the mesh. (Necessary for moving light, if it should collide)     |
+| Mesh Enable Gravity | `Boolean` | False         | Enable gravity for the mesh.                                                                   |
+| Mesh Scale | `Vector` | (1, 1, 1)     | Scale of the mesh.                                                                             |
 
 ### Light Settings
 
