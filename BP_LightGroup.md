@@ -13,4 +13,7 @@ This component can get all lights within a radius on "Begin Play" and add them t
 | Tags Filter              | `Set<ECustomLightTag>`        | []            | Array of tags used to filter the lights in the group.                                                  |
 | Auto Register Radius     | `Float`                       | 0.0           | Radius used to automatically register lights in the group.                                             |
 | Auto Scan on Begin Play? | `Boolean`                     | True          | If true, the group will automatically scan for lights on "Begin Play" within the radius.               |
-| Include Children?         | `Boolean`                     | False         | If true, the group will include child Lights (Connected Lights, see [BP_Light](BP_Light)) in the scan. |
+| Include Children?        | `Boolean`                     | False         | If true, the group will include child Lights (Connected Lights, see [BP_Light](BP_Light)) in the scan. |
+| Auto Sort Lights?        | `Boolean`                     | False         | If true, the lights will be sorted by distance from the group.                                         |
+| Sort Mode                | `Enum`                        | `X`                                                                                                    | Mode used to sort the lights. Options: `X`, `Y`, `Z`.                              |
+| Ascending?                | `Boolean`                     | True          | If true, the lights will be sorted in ascending order.                                                 |
